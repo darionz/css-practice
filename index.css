@@ -1,8 +1,9 @@
 .container {
   border: 5px solid #ffcc5c;
   display: flex;
-  flex-direction: column;
-  height: 100%;
-  justify-content: flex-end;
-  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.container > div {
+  width: 300px;
 }
