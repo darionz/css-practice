@@ -3,12 +3,13 @@
   display: flex;
 }
 
-.home {
-  flex-grow: 1;
-  flex-shrink: 1;
-  flex-basis: 200px;
+.item1 {
+  order: 3;
+}
+.item2 {
+  order: 2;
 }
 
-.logout {
-  flex: 10 1 200px;
+.item3 {
+  order: 1;
 }
