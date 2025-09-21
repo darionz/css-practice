@@ -1,9 +1,14 @@
 .container {
   border: 5px solid #ffcc5c;
   display: flex;
-  flex-wrap: wrap;
 }
 
-.container > div {
-  width: 300px;
+.home {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 200px;
+}
+
+.logout {
+  flex: 10 1 200px;
 }
