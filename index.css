@@ -1,14 +1,8 @@
 .container {
   border: 5px solid #ffcc5c;
   display: flex;
+  flex-direction: column;
   height: 100%;
-  align-items: center;
-}
-
-.logout {
-  align-self: flex-start;
-}
-
-.home {
-  align-self: flex-end;
+  justify-content: flex-end;
+  align-items: flex-end;
 }
