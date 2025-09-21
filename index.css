@@ -1,12 +1,14 @@
 .container {
   border: 5px solid #ffcc5c;
   display: flex;
+  height: 100%;
+  align-items: center;
 }
 
-.container > div {
-  flex: 1;
+.logout {
+  align-self: flex-start;
 }
 
-.container > .search {
-  flex: 2;
+.home {
+  align-self: flex-end;
 }
